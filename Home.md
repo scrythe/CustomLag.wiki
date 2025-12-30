@@ -51,3 +51,50 @@ Configure additional options. <br> Go to
 
 Set the extra lag of a player. <br> This is the same as the
 [Lag command](#lag-command).
+
+### Reload command
+
+```mcfunction
+/customlag reload
+```
+
+Reload the config from the customlag.toml file.
+
+### Reset command
+
+```mcfunction
+/customlag reset
+```
+
+Reset everything to its default values.
+
+## Customlag config command
+
+```mcfunction
+/customlag config
+```
+
+Customise certain options by changing the values of the field <br> All
+subcommands of config.
+
+### useOnlyOnePingPacket
+
+Whether to use only one Ping/Keepalive packet to determine the latency or the
+average of the latest 4.
+
+Default value is false.
+
+### pingSendInterval
+
+Custom Ping/Keepalive Packet Interval. <br> Sending more frequent Ping Packets
+(but also reducing the time when a player gets kicked). <br> Set to -1 to use
+minecraft's default value.
+
+Default value is -1.
+
+### showNumeralPing
+
+Show a numeral ping instead of the ping bar (this option works only for the
+client).
+
+Default value is false.
